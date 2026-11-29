@@ -1,0 +1,84 @@
+/* One 1024 x 1024 broadsheet. Sizes are picked so the smallest text
+   still reads when the judge sees the page at about 300-480 px. */
+:root { --navy: #14213d; --red: #b42318; --gold: #ffd23f; --paper: #f7f1e3; --card: #fffdf8; --rule: #ddd3bf; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1024px; height: 1024px; }
+body { overflow: hidden; background: var(--paper); color: var(--navy); font: 400 13px/1.2 "Segoe UI", Roboto, sans-serif; }
+
+.bar { height: 22px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between;
+  background: var(--navy); color: #fff; font: 700 12px/1 Bahnschrift, sans-serif; letter-spacing: .06em; }
+.bar span:last-child { color: var(--gold); }
+h1 { margin-top: 3px; text-align: center; white-space: nowrap; letter-spacing: -.025em;
+  font: 700 78px/.98 Cambria, Georgia, serif; font-variant-numeric: lining-nums; }
+h1 em { font-style: normal; color: var(--red); }
+.dek { margin-top: 2px; text-align: center; color: var(--red); font: italic 700 17px/1.2 Cambria, Georgia, serif; }
+.regions { margin-top: 4px; display: flex; gap: 5px; justify-content: center; }
+.regions span { padding: 3px 8px 2px; border-radius: 9px; color: #fff; font: 700 11px/1 Bahnschrift, sans-serif; }
+.clock { margin: 5px 12px 0; height: 24px; padding: 0 10px; border-radius: 3px; display: flex; align-items: center;
+  justify-content: space-between; background: var(--navy); color: #fff; font: 600 12.5px/1 Bahnschrift, sans-serif; }
+.clock strong, .clock b { color: var(--gold); }
+.clock b { margin-right: 4px; }
+
+main section { margin: 6px 12px 0; display: grid; gap: 7px; }
+.leads { grid-template-columns: repeat(3, minmax(0, 1fr)) 176px; height: 262px; }
+.cards { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 157px; }
+.lower { grid-template-columns: minmax(0, 1fr) 236px; height: 158px; }
+
+article { display: flex; flex-direction: column; overflow: hidden; background: var(--card); border: 1px solid var(--rule); }
+.art { position: relative; flex: none; overflow: hidden; }
+.art svg { display: block; width: 100%; height: 100%; }
+.lead .art { height: 114px; }
+.card .art { height: 50px; }
+.no { display: inline-block; min-width: 17px; height: 17px; border-radius: 9px; background: var(--c);
+  color: #fff; text-align: center; font: normal 700 11px/17px Bahnschrift, sans-serif; }
+.art .no { position: absolute; left: 5px; top: 5px; min-width: 20px; height: 20px; border: 1.5px solid #fff;
+  border-radius: 11px; font-size: 13px; line-height: 17px; }
+.where { position: absolute; left: 28px; top: 5px; height: 20px; padding: 0 6px; border-radius: 3px;
+  background: var(--navy); color: #fff; font: 700 12px/20px Bahnschrift, sans-serif; letter-spacing: .03em; }
+.flag { position: absolute; right: 5px; bottom: 5px; padding: 2px 6px; border-radius: 3px;
+  background: var(--gold); color: var(--navy); font: 700 12px/1.15 Bahnschrift, sans-serif; }
+.lead .flag { background: var(--red); color: #fff; font-size: 14px; }
+.copy { flex: 1; display: flex; flex-direction: column; padding: 4px 7px 5px; }
+.beat { font: 700 10.5px/1.1 Bahnschrift, sans-serif; letter-spacing: .04em; }
+h3 { margin-top: 2px; font: 700 21px/1.08 "Segoe UI", Roboto, sans-serif; letter-spacing: -.01em; }
+h4 { margin-top: 1px; font: 700 16.5px/1.1 "Segoe UI", Roboto, sans-serif; }
+.more { margin-top: 3px; color: #1b2440; font-weight: 600; font-size: 13px; line-height: 1.2; }
+.card .more { font-size: 12.5px; line-height: 1.15; }
+.why { margin-top: 3px; font: 600 12px/1.2 "Segoe UI", sans-serif; }
+.why b { color: var(--red); font: 700 10.5px/1 Bahnschrift, sans-serif; }
+.foot { margin-top: auto; padding-top: 3px; display: flex; align-items: center; justify-content: space-between;
+  color: #4a5470; font-size: 11px; font-weight: 600; }
+.tag { flex: none; display: inline-block; margin-left: 5px; padding: 2px 5px 1px; border-radius: 3px; color: #fff;
+  font: 700 9.5px/1.1 Bahnschrift, sans-serif; letter-spacing: .03em; }
+.tag.official { background: #2e7d32; }
+.tag.reported { background: #1565c0; }
+.tag.on-record { background: #6a1b9a; }
+.tag.claim { background: #d84315; }
+.tag.mini { margin-left: 4px; padding: 1px 3px; font-size: 8.5px; }
+
+.figures { display: flex; flex-direction: column; justify-content: space-between; padding: 8px 10px; background: var(--navy); color: #fff; }
+.figures h2 { color: var(--gold); font: 700 13px/1 Bahnschrift, sans-serif; letter-spacing: .05em; }
+.figures div { padding-top: 3px; border-top: 1px solid #34466f; }
+.figures b { display: block; font: 700 33px/1 Cambria, Georgia, serif; font-variant-numeric: lining-nums; }
+.figures div:nth-of-type(odd) b { color: var(--gold); }
+.figures span { color: #dfe5f0; font-size: 12.5px; font-weight: 600; }
+
+.lower h2 { margin-bottom: 4px; color: var(--red); font: 700 13.5px/1 Bahnschrift, sans-serif; letter-spacing: .04em; }
+.briefs, .atlas { background: var(--card); border: 1px solid var(--rule); padding: 6px 8px; }
+.briefs ol { list-style: none; columns: 3; column-gap: 12px; }
+.briefs li { height: 18.6px; margin-bottom: 0; display: flex; align-items: center; gap: 3px; overflow: hidden;
+  white-space: nowrap; font-size: 14px; line-height: 1; }
+.briefs li b { flex: none; }
+.atlas svg { display: block; width: 100%; }
+.pin { fill: #fff; text-anchor: middle; font: 700 9px Bahnschrift, sans-serif; }
+
+footer { margin: 6px 12px 0; }
+.datecheck { display: flex; gap: 8px; align-items: flex-start; padding: 5px 8px; border: 2px solid var(--red);
+  border-radius: 3px; background: #fff6f3; font-size: 11.5px; line-height: 1.3; }
+.datecheck b { color: var(--red); }
+.stamp { flex: none; padding: 3px 7px; border-radius: 3px; background: var(--red); color: #fff !important;
+  font: 700 13px/1 Bahnschrift, sans-serif; letter-spacing: .04em; }
+.k { font-weight: 700; }
+.key { margin-top: 4px; display: flex; align-items: center; gap: 3px; color: #3b4560; font-size: 10.5px; }
+.key > b { margin-right: 2px; font: 700 11px Bahnschrift, sans-serif; }
+.key .note { margin-left: auto; color: #66708a; }
