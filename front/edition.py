@@ -54,9 +54,9 @@ LEADS = [
 ]
 
 CARDS = [
-    dict(region="oceania", place="MELBOURNE", lon=144.96, lat=-37.81, sure="reported", beat="ELECTION",
-         head="Victoria's Labor loses power after 12 years",
-         detail="Jess Wilson's Coalition wins; Carroll concedes.",
+    dict(region="oceania", place="MELBOURNE, AUSTRALIA", lon=144.96, lat=-37.81, sure="reported", beat="STATE ELECTION",
+         head="Australia's Victoria ousts Labor",
+         detail="Coalition wins after 12 years of Labor rule.",
          by="ABC News", link="https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
          picture="victoria_vote", badge="NEW PREMIER"),
     dict(region="mideast", place="JERUSALEM", lon=35.21, lat=31.77, sure="on record", beat="POLITICS",
@@ -70,12 +70,12 @@ CARDS = [
          by="AFP", link="https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
          picture="wedding_strike", badge="21 DEAD"),
     dict(region="mideast", place="GAZA CITY", lon=34.45, lat=31.5, sure="reported", beat="WAR",
-         head="Strike on a Gaza clinic kills 2 MSF guards",
+         head="Gaza clinic strike kills 2 MSF guards",
          detail="MSF says staff; Israel says Hamas members.",
          by="The Guardian", link="https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
          picture="gaza_clinic", badge="CLINIC HIT"),
     dict(region="lat_am", place="FALKLANDS", lon=-59.5, lat=-51.0, sure="official", beat="LAW OF THE SEA",
-         head="UN sea court rejects Argentina's oil bid",
+         head="UN court rejects Argentina oil bid",
          detail="UK-backed Sea Lion drilling can go on.",
          by="ITLOS", link="https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
          picture="oil_ruling", badge="BID REJECTED"),
@@ -89,18 +89,18 @@ CARDS = [
          detail="Off Manhattan Beach; no major damage.",
          by="USGS", link="https://earthquake.usgs.gov/earthquakes/map/",
          picture="la_quake", badge="MAGNITUDE 5.0"),
-    dict(region="n_am", place="UNITED STATES", lon=-95.0, lat=39.0, sure="reported", beat="RETAIL",
-         head="Black Friday online sales hit $13.1bn",
-         detail="A record, up 11.1% on last year, Adobe says.",
-         by="Adobe · Reuters", link="https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
-         picture="shopping", badge="$13.1BN"),
+    dict(region="europe", place="TIRANA, ALBANIA", lon=19.82, lat=41.33, sure="official", beat="PROTEST",
+         head="Albania protest clashes: 35 hurt",
+         detail="Police fire tear gas and water cannon.",
+         by="Health Ministry", link="https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+         picture="street_clash", badge="35 HURT"),
     dict(region="europe", place="CRETE, GREECE", lon=24.8, lat=35.2, sure="official", beat="MIGRATION",
-         head="About 1,000 migrants reach Crete",
+         head="1,000 migrants reach Crete",
          detail="Two found dead on Gavdos; boats left Libya.",
          by="Coastguard", link="https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours",
          picture="sea_rescue", badge="~1,000 RESCUED"),
     dict(region="space", place="TIANGONG", lon=None, lat=None, sure="official", beat="SPACE",
-         head="China's station crews hand over in orbit",
+         head="China's space crews swap in orbit",
          detail="Pakistan's Zeeshan Ali to fly home next.",
          by="CMSA", link="https://www.globaltimes.cn/page/202611/1375229.shtml",
          picture="orbit_handover", badge="KEYS HANDED OVER"),
@@ -108,23 +108,23 @@ CARDS = [
 
 # One-liners: place, words, sure, lon, lat, region, beat, link
 BRIEFS = [
-    ("Tirana", "Protest clashes; 35 hurt", "official", 19.82, 41.33, "europe", "PROTEST",
-     "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"),
+    ("Moscow", "400+ drones at city", "on record", 37.6, 55.75, "rus_ukr", "WAR",
+     "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/"),
     ("Rostov", "Refinery hit", "claim", 39.7, 47.23, "rus_ukr", "WAR",
      "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"),
     ("Bryansk", "Bus hit; 9 hurt", "claim", 34.36, 53.25, "rus_ukr", "WAR",
      "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/"),
     ("Kyiv", "Strike on key facility", "on record", 30.52, 50.45, "rus_ukr", "WAR",
      "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"),
-    ("Khartoum", "Rubbish clean-up drive", "reported", 32.53, 15.5, "africa", "CITIES",
+    ("Khartoum", "Rubbish clean-up", "reported", 32.53, 15.5, "africa", "CITIES",
      "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets"),
     ("Manchester", "Brentford win 4-0", "official", -2.29, 53.46, "europe", "FOOTBALL",
      "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut"),
     ("Stockholm", "Neo-Nazi march", "reported", 18.07, 59.33, "europe", "EXTREMISM",
      "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital"),
-    ("Sanaa", "Strikes on Houthis, 13 hurt", "reported", 44.21, 15.35, "mideast", "WAR",
+    ("Sanaa", "Strikes; 13 hurt", "reported", 44.21, 15.35, "mideast", "WAR",
      "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"),
-    ("Kuwait", "Italy: drone was Iranian", "on record", 47.98, 29.37, "mideast", "WAR",
+    ("Kuwait", "Italy blames Iran drone", "on record", 47.98, 29.37, "mideast", "WAR",
      "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"),
     ("Iran", "Bad alcohol kills 20+", "reported", 52.53, 29.6, "mideast", "HEALTH",
      "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured"),
@@ -132,7 +132,7 @@ BRIEFS = [
      "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"),
     ("Rakhine", "Market strike kills 9", "reported", 93.2, 20.6, "asia_se", "WAR",
      "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks"),
-    ("Christchurch", "NZ 356, India 116-6", "official", 172.64, -43.53, "oceania", "CRICKET",
+    ("Christchurch", "NZ lead India", "official", 172.64, -43.53, "oceania", "CRICKET",
      "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch"),
     ("Comilla", "Bangladesh road clash", "reported", 91.18, 23.46, "asia_s", "UNREST",
      "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on"),
@@ -155,18 +155,19 @@ BRIEFS = [
 FIGURES = [
     ("1,246", "drones, Russia's claim"),
     ("10 dead", "Kunar school blast"),
-    ("$13.1bn", "US Black Friday online"),
+    ("~1,000", "migrants reach Crete"),
     ("M6.7", "Kamchatka quake, Russia"),
 ]
 
 CLOCK = [
-    ("05:30", "Kunar blast"), ("07:00", "Victoria polls shut"), ("08:00", "Taiwan polls shut"),
+    ("05:30", "Kunar blast"), ("07:00", "Australia polls shut"), ("08:00", "Taiwan polls shut"),
     ("11:00", "Falklands ruling"), ("13:15", "Kamchatka M6.7"), ("17:30", "LA M5.0 quake"),
 ]
 
-TOP_LINE = ["Taiwan and Victoria vote", "a blast beside an Afghan school kills 10", "Russia claims 1,246 drones"]
+TOP_LINE = ["Taiwan and Australia's Victoria vote", "a blast beside an Afghan school kills 10",
+            "Russia claims 1,246 drones"]
 
 NOT_TODAY = [
-    ("US bank failure", "Fri 27"), ("Uganda Ebola trial", "Fri 27"),
-    ("Norse Atlantic collapse", "Fri 27"), ("Kuwait drone deaths", "Thu 26"), ("Spain votes", "Sun 29"),
+    ("Black Friday sales", "Fri 27"), ("US bank failure", "Fri 27"), ("Uganda Ebola trial", "Fri 27"),
+    ("Norse Atlantic collapse", "Fri 27"), ("Spain votes", "Sun 29"),
 ]

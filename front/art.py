@@ -91,13 +91,10 @@ def taiwan_vote():
               path("M64 70V44h32v26", "#fff", "#999", 1),
               path("M72 56l6 7 12-14", "none", "#1b8f3a", 4, 'stroke-linecap="round"'),
               label(80, 104, "VOTE", 15, "#fff"),
-              rect(206, 12, 110, 58, "#fffdf8", 'rx="3" opacity=".96"')]
-    for i in range(22):  # 22 city and county races: 10 to the DPP, 12 to the rest
+              rect(206, 14, 110, 34, "#fffdf8", 'rx="3" opacity=".96"')]
+    for i in range(22):  # 22 city and county races: 10 to the DPP (green), 12 to the rest
         colour = "#1b8f3a" if i < 10 else "#1e4fa3"
-        parts.append(rect(212 + (i % 11) * 9, 18 + (i // 11) * 11, 7.5, 9, colour))
-    parts += [label(212, 56, "DPP 10", 11.5, "#1b8f3a", "start"),
-              label(256, 56, "OTHERS 12", 10.5, "#1e4fa3", "start"),
-              label(212, 67, "22 city and county races", 7.5, "#555", "start")]
+        parts.append(rect(212 + (i % 11) * 9, 19 + (i // 11) * 12, 7.5, 10, colour))
     return canvas(320, 130, [rect(0, 0, 320, 130, "url(#tw)")] + parts, ("tw", "#cfe3f1", "#eef4f8"))
 
 
@@ -232,6 +229,25 @@ def shopping():
     return canvas(200, 80, parts)
 
 
+def street_clash():
+    """Protesters face a riot line; a water cannon arcs over a smoky street."""
+    parts = [rect(0, 0, 200, 80, "#e9e4da"), rect(0, 62, 200, 18, "#9e9e9e"),
+             rect(118, 14, 76, 48, "#d7c9ae"), rect(118, 10, 76, 6, "#b8a47f")]
+    parts += [rect(126 + i * 17, 24, 9, 12, "#7a8a9a") for i in range(4)]
+    parts += smoke(96, 52, 4, grey="#9aa0a6", step=(6, -8), grow=3, start=7)
+    for i in range(6):  # protesters, left
+        x = 10 + i * 13
+        parts += [dot(x, 44, 4.5, "#5d4037"), rect(x - 5, 49, 10, 14, "#c62828" if i % 2 else "#1565c0", 'rx="3"')]
+    parts.append(rect(16, 26, 26, 14, "#fff", 'stroke="#555"'))
+    parts.append(path("M29 40v8", "none", "#555", 1.5))
+    for i in range(4):  # riot police, right, with shields
+        x = 132 + i * 15
+        parts += [dot(x, 44, 4.5, NAVY), rect(x - 6, 48, 12, 15, "#263238", 'rx="2"')]
+    parts.append(path("M186 30Q150 6 100 38", "none", "#64b5f6", 3, 'stroke-dasharray="5 3"'))
+    parts.append(rect(180, 26, 16, 12, "#37474f", 'rx="2"'))
+    return canvas(200, 80, parts)
+
+
 def sea_rescue():
     parts = [rect(0, 0, 200, 80, "#e8f1f8"), rect(0, 52, 200, 28, "#1f5f8b"),
              path("M0 62h200M0 72h200", "none", "#4f8fc0", 2, 'stroke-dasharray="10 8"'),
@@ -257,5 +273,5 @@ PICTURES = {
     "taiwan_vote": taiwan_vote, "school_blast": school_blast, "drone_night": drone_night,
     "victoria_vote": victoria_vote, "pm_rotation": pm_rotation, "wedding_strike": wedding_strike,
     "gaza_clinic": gaza_clinic, "oil_ruling": oil_ruling, "cup_final": cup_final, "la_quake": la_quake,
-    "shopping": shopping, "sea_rescue": sea_rescue, "orbit_handover": orbit_handover,
+    "shopping": shopping, "street_clash": street_clash, "sea_rescue": sea_rescue, "orbit_handover": orbit_handover,
 }

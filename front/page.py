@@ -47,8 +47,8 @@ def card_block(n, story):
     colour = ed.REGION[story["region"]][1]
     return ("<article class=\"card\">" + picture_box(n, story) +
             f'<div class="copy"><p class="beat" style="color:{colour}">{story["beat"]}</p>'
-            f'<h4>{esc(story["head"])}</h4><p class="more">{esc(story["detail"])}</p>'
-            f'<p class="foot">{esc(story["by"])}{tag(story["sure"])}</p></div></article>')
+            f'<h4>{esc(story["head"])}</h4>'
+            f'<p class="foot">{tag(story["sure"])}</p></div></article>')
 
 
 def brief_line(n, brief):
@@ -96,7 +96,7 @@ def build():
 <html lang="en"><head><meta charset="utf-8"><title>{ed.DATE_TEXT}</title><style>{css}</style></head>
 <body>
 <header class="bar"><span>THE WORLD IN ONE DAY</span>
-<span>{total} STORIES · {len(REGION_COUNT)} REGIONS · {BEATS} FIELDS · ALL FROM {ed.DATE_TEXT.upper()}</span></header>
+<span>{total} STORIES · {len(REGION_COUNT)} REGIONS · {BEATS} FIELDS · EVERY ONE FROM {" ".join(ed.DATE_TEXT.split()[:3]).upper()}</span></header>
 <h1>{day} <em>{year}</em></h1>
 <p class="dek">{" · ".join(esc(t) for t in ed.TOP_LINE)}</p>
 <nav class="regions">{pills}</nav>
