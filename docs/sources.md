@@ -2,7 +2,7 @@
 
 Every item happened, or was first reported, on Saturday 28 November 2026.
 
-1. **TAIPEI** (reported): KMT holds Taipei as Taiwan votes; DPP gains. Mayor Chiang Wan-an wins again; the ruling DPP takes 10 of 22 races. [Al Jazeera · Reuters · The Guardian](https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race)
+1. **TAIPEI** (reported): KMT keeps Taipei; DPP wins 10 of 22 races. Mayor Chiang Wan-an re-elected; the ruling DPP has its best local result in a decade. [Al Jazeera · Reuters · The Guardian](https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race)
 2. **KUNAR, AFGHANISTAN** (official): Blast beside a school kills 10 students. Mining dynamite stored next to a school in Asadabad exploded; 110 hurt. [Interior Ministry · AP · BBC](https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region)
 3. **MOSCOW** (claim): Russia says it downed 1,246 Ukrainian drones. A near-record one-night claim. Russian drones killed 10 in Ukraine. [Russian MoD · Reuters · AJ](https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10)
 4. **MELBOURNE, AUSTRALIA** (reported): Australia's Victoria ousts Labor. Coalition wins after 12 years of Labor rule. [ABC News](https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320)
@@ -36,7 +36,19 @@ Every item happened, or was first reported, on Saturday 28 November 2026.
 32. **San José** (reported): UN's Albanese leaves. [source](https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict)
 33. **Taichung** (reported): DPP wins it back. [source](https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race)
 34. **Niddrie** (reported): Premier loses own seat. [source](https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988)
+35. **Bologna** (official): Spain win Davis Cup semi. [source](https://www.daviscup.com/en/news/great-britain-v-spain-sf-recap)
+36. **E. Cape** (official): Mlambo-Ngcuka laid to rest. [source](https://www.sanews.gov.za/south-africa/president-ramaphosa-holds-mlambo-ngcuka-standard-public-office)
+37. **Baghdad** (on record): Iran warns Iraq over US. [source](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown)
+38. **Sylhet** (reported): Petrol bomb at MP's home. [source](https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet)
+39. **Magway** (reported): Raids kill 60+ in 3 days. [source](https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead)
+40. **Honduras** (reported): Bus crash kills 9. [source](https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/)
+41. **Ecuador** (reported): El Niño floods too. [source](https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador)
+42. **Hebron** (reported): Settlers beat 5. [source](https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726)
+43. **Java** (reported): Boy saved from 30 m well. [source](https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia)
+44. **NBC** (reported): Gaza aid ad pulled. [source](https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports)
+45. **New Jersey** (reported): Storm clean-up. [source](https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast)
+46. **Lima** (official): 677 spiders, bugs seized. [source](https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport)
 
-Left out as other days' news: Black Friday sales (Fri 27 Nov); US bank failure (Fri 27 Nov); Uganda Ebola trial (Fri 27 Nov); Norse Atlantic collapse (Fri 27 Nov); Spain votes (Sun 29 Nov).
+Left out as other days' news: Black Friday sales (Fri 27 Nov); US bank failure (Fri 27 Nov); Uganda Ebola trial (Fri 27 Nov); Norse Atlantic collapse (Fri 27 Nov); Puerto Rico protest (Fri 27 Nov); Paraguay bank arrest (Fri 27 Nov); Spain votes (Sun 29 Nov).
 
 Map outline: Natural Earth 1:110m land, public domain.

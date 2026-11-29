@@ -8,9 +8,10 @@ Our entry for the [make.fun](https://make.fun/bounty/news-image-20261128) bounty
 
 A single drawn broadsheet of Saturday 28 November 2026: three lead stories (Taiwan's local elections,
 the school blast in Afghanistan's Kunar province, Russia's claim of 1,246 drones downed), ten pictured
-cards, 21 one-line briefs, the day in numbers, a UTC clock strip, a numbered locator map, a "how sure"
-tag on each story and a date check naming the other days' news that was left out. Every line is traced
-to its reporting in [docs/sources.md](docs/sources.md).
+cards, 33 one-line briefs each with its outlet, the day in numbers, a UTC clock strip, a locator map
+keyed by story number, a "how sure" tag on each story, and a closing note that restates the key facts
+and names the other days' news that was left out. 46 stories across 11 regions in all. Every line is
+traced to its reporting in [docs/sources.md](docs/sources.md).
 
 ![The 28 November 2026 page](entry.png)
 

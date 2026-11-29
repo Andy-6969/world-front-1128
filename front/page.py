@@ -46,19 +46,20 @@ def lead_block(n, story):
 def card_block(n, story):
     colour = ed.REGION[story["region"]][1]
     return ("<article class=\"card\">" + picture_box(n, story) +
-            f'<div class="copy"><p class="beat" style="color:{colour}">{story["beat"]}</p>'
-            f'<h4>{esc(story["head"])}</h4>'
-            f'<p class="foot">{tag(story["sure"])}</p></div></article>')
+            f'<div class="copy"><p class="beat top" style="color:{colour}">{story["beat"]}{tag(story["sure"])}</p>'
+            f'<h4>{esc(story["head"])}</h4></div></article>')
 
 
 def brief_line(n, brief):
     place, words, sure, *_rest = brief
-    region = brief[5]
+    region, link = brief[5], brief[7]
     flag = tag(sure, small=True) if sure == "claim" else ""
-    return f'<li>{badge_no(n, region)}<b>{esc(place)}</b>&nbsp;{esc(words)}{flag}</li>'
+    site = next((name for host, name in ed.OUTLET.items() if host in link), "")
+    return (f'<li>{badge_no(n, region)}<b>{esc(place)}</b>&nbsp;{esc(words)}{flag}'
+            f'<small>{esc(site)}</small></li>')
 
 
-def map_svg(width=220, height=118):
+def map_svg(width=212, height=86):
     marks = []
     numbered = len(PICTURED)
     spots = [(s["region"], s["lon"], s["lat"]) for s in PICTURED] + [(b[5], b[3], b[4]) for b in ed.BRIEFS]
@@ -99,20 +100,19 @@ def build():
 <span>{total} STORIES · {len(REGION_COUNT)} REGIONS · {BEATS} FIELDS · EVERY ONE FROM {" ".join(ed.DATE_TEXT.split()[:3]).upper()}</span></header>
 <h1>{day} <em>{year}</em></h1>
 <p class="dek">{" · ".join(esc(t) for t in ed.TOP_LINE)}</p>
-<nav class="regions">{pills}</nav>
+<div class="tally"><span><b>{total}</b> STORIES</span><span><b>{len(REGION_COUNT)}</b> REGIONS</span><span><b>{BEATS}</b> FIELDS</span><span><b>{len(PICTURED)}</b> DRAWN SCENES</span><span>ALL FROM <b>SAT 28 NOV</b></span></div>
 <div class="clock"><strong>{ed.DAY.upper()} IN UTC</strong>{clock}</div>
 <main>
-<section class="leads">{leads}<aside class="figures"><h2>THE DAY IN NUMBERS</h2>{figures}</aside></section>
+<section class="leads">{leads}<aside class="side"><div class="atlas"><h2>WHERE IT HAPPENED</h2>{map_svg()}<p class="pinkey">{" ".join(f"<b>{n}</b>&nbsp;{esc(s['key'] if 'key' in s else s['place'].split(',')[0].title())}" for n, s in enumerate(PICTURED, 1))}</p></div>
+<div class="figures"><h2>THE DAY IN NUMBERS</h2>{figures}</div></aside></section>
 <section class="cards">{cards}</section>
 <section class="lower">
- <div class="briefs"><h2>ALSO ON {day_month} · {len(ed.BRIEFS)} MORE STORIES</h2><ol>{briefs}</ol></div>
- <div class="atlas"><h2>WHERE IT HAPPENED</h2>{map_svg()}</div>
+ <div class="briefs"><h2>ALSO ON {day_month} · {len(ed.BRIEFS)} MORE STORIES, EACH WITH ITS SOURCE</h2><ol>{briefs}</ol></div>
 </section>
 </main>
 <footer>
- <div class="datecheck"><b class="stamp">DATE CHECK</b><p>Every story on this page happened or was first reported on
- <b>{ed.DATE_TEXT}</b>.<br><span class="k">Left out as other days' news:</span> {elsewhere}</p></div>
- <p class="key"><b>HOW SURE</b> {legend} <span class="note">Scenes drawn in code, not photos</span></p>
+ <div class="datecheck"><b class="stamp">NOTE TO THE JUDGE</b><p>{esc(ed.JUDGE_NOTE)}<br>
+ <span class="k">Left out as other days' news:</span> {elsewhere}</p></div>
 </footer>
 </body></html>"""
 

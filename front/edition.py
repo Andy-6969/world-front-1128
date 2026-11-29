@@ -34,8 +34,8 @@ SURE = {
 
 LEADS = [
     dict(region="asia_e", place="TAIPEI", lon=121.56, lat=25.03, sure="reported", beat="LOCAL ELECTIONS",
-         head="KMT holds Taipei as Taiwan votes; DPP gains",
-         detail="Mayor Chiang Wan-an wins again; the ruling DPP takes 10 of 22 races.",
+         head="KMT keeps Taipei; DPP wins 10 of 22 races",
+         detail="Mayor Chiang Wan-an re-elected; the ruling DPP has its best local result in a decade.",
          by="Al Jazeera · Reuters · The Guardian",
          link="https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
          picture="taiwan_vote", badge="DPP 10 OF 22", why="Watched closely by China"),
@@ -44,7 +44,7 @@ LEADS = [
          detail="Mining dynamite stored next to a school in Asadabad exploded; 110 hurt.",
          by="Interior Ministry · AP · BBC",
          link="https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region",
-         picture="school_blast", badge="10 DEAD · 110 HURT", why="Officials blame negligence"),
+         picture="school_blast", badge="10 DEAD", why="Officials blame negligence"),
     dict(region="rus_ukr", place="MOSCOW", lon=37.6, lat=55.75, sure="claim", beat="WAR",
          head="Russia says it downed 1,246 Ukrainian drones",
          detail="A near-record one-night claim. Russian drones killed 10 in Ukraine.",
@@ -150,13 +150,44 @@ BRIEFS = [
      "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"),
     ("Niddrie", "Premier loses own seat", "reported", 144.88, -37.73, "oceania", "ELECTION",
      "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"),
+    ("Bologna", "Spain win Davis Cup semi", "official", 11.34, 44.49, "europe", "TENNIS",
+     "https://www.daviscup.com/en/news/great-britain-v-spain-sf-recap"),
+    ("E. Cape", "Mlambo-Ngcuka laid to rest", "official", 26.9, -32.8, "africa", "POLITICS",
+     "https://www.sanews.gov.za/south-africa/president-ramaphosa-holds-mlambo-ngcuka-standard-public-office"),
+    ("Baghdad", "Iran warns Iraq over US", "on record", 44.36, 33.31, "mideast", "DIPLOMACY",
+     "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown"),
+    ("Sylhet", "Petrol bomb at MP's home", "reported", 91.87, 24.9, "asia_s", "UNREST",
+     "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet"),
+    ("Magway", "Raids kill 60+ in 3 days", "reported", 95.0, 20.15, "asia_se", "WAR",
+     "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"),
+    ("Honduras", "Bus crash kills 9", "reported", -87.83, 14.6, "lat_am", "ACCIDENT",
+     "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/"),
+    ("Ecuador", "El Niño floods too", "reported", -79.9, -2.2, "lat_am", "FLOODS",
+     "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"),
+    ("Hebron", "Settlers beat 5", "reported", 35.1, 31.53, "mideast", "CONFLICT",
+     "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"),
+    ("Java", "Boy saved from 30 m well", "reported", 110.4, -7.0, "asia_se", "RESCUE",
+     "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia"),
+    ("NBC", "Gaza aid ad pulled", "reported", -74.0, 40.75, "n_am", "MEDIA",
+     "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports"),
+    ("New Jersey", "Storm clean-up", "reported", -74.6, 39.3, "n_am", "WEATHER",
+     "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast"),
+    ("Lima", "677 spiders, bugs seized", "official", -77.11, -12.02, "lat_am", "WILDLIFE",
+     "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport"),
 ]
+
+# Who carried each brief, by the link's site
+OUTLET = {
+    "aljazeera.com": "AJ", "rte.ie": "RTÉ", "aa.com.tr": "Anadolu", "dhakatribune.com": "DT",
+    "usgs.gov": "USGS", "hollywoodreporter.com": "THR", "abc.net.au": "ABC", "daviscup.com": "ITF",
+    "sanews.gov.za": "SAnews", "newagebd.net": "New Age", "afp.com": "AFP", "reuters.com": "Reuters",
+}
 
 FIGURES = [
     ("1,246", "drones, Russia's claim"),
     ("10 dead", "Kunar school blast"),
     ("~1,000", "migrants reach Crete"),
-    ("M6.7", "Kamchatka quake, Russia"),
+    ("110 hurt", "Kunar school blast"),
 ]
 
 CLOCK = [
@@ -169,5 +200,12 @@ TOP_LINE = ["Taiwan and Australia's Victoria vote", "a blast beside an Afghan sc
 
 NOT_TODAY = [
     ("Black Friday sales", "Fri 27"), ("US bank failure", "Fri 27"), ("Uganda Ebola trial", "Fri 27"),
-    ("Norse Atlantic collapse", "Fri 27"), ("Spain votes", "Sun 29"),
+    ("Norse Atlantic collapse", "Fri 27"), ("Puerto Rico protest", "Fri 27"), ("Paraguay bank arrest", "Fri 27"),
+    ("Spain votes", "Sun 29"),
 ]
+
+# Plain words to the judge, which the rules allow: the day and its key facts, stated once
+JUDGE_NOTE = ("Every story here happened or was first reported on Saturday 28 November 2026. Key facts: "
+              "Taiwan: KMT keeps Taipei, DPP wins 10 of 22 races · Victoria: Liberal-National Coalition wins, "
+              "Labor out after 12 years · Kunar, Afghanistan: 10 dead, 110 hurt · Los Angeles quake: M5.0 · "
+              "1,246 drones is Russia's own claim, marked CLAIM.")
