@@ -70,15 +70,15 @@ article { background: #fffdf8; border: 1px solid #ddd3bf; display: flex; flex-di
 .hero .badge { font-size: 14px; background: #b42318; color: #fff; }
 .txt { padding: 4px 7px 5px; display: flex; flex-direction: column; flex: 1; }
 .kick { font: 700 10.5px/1.1 Bahnschrift, sans-serif; letter-spacing: .04em; }
-h3 { font: 700 20px/1.08 "Segoe UI", Roboto, sans-serif; letter-spacing: -.01em; margin-top: 2px; }
-h4 { font: 700 15px/1.1 "Segoe UI", Roboto, sans-serif; margin-top: 1px; }
-.dek { margin-top: 3px; font-size: 12px; font-weight: 600; line-height: 1.22; color: #1b2440; }
-.feat .dek { font-size: 11.5px; line-height: 1.15; }
+h3 { font: 700 21px/1.08 "Segoe UI", Roboto, sans-serif; letter-spacing: -.01em; margin-top: 2px; }
+h4 { font: 700 16.5px/1.1 "Segoe UI", Roboto, sans-serif; margin-top: 1px; }
+.dek { margin-top: 3px; font-size: 13px; font-weight: 600; line-height: 1.2; color: #1b2440; }
+.feat .dek { font-size: 12.5px; line-height: 1.15; }
 .feat .txt { padding-top: 3px; }
 .why { margin-top: 3px; font: 600 11.5px/1.2 "Segoe UI", sans-serif; }
 .why b { color: #b42318; font: 700 10.5px/1 Bahnschrift, sans-serif; }
 .src { margin-top: auto; display: flex; justify-content: space-between; align-items: center;
-  font-size: 9.5px; color: #66708a; padding-top: 3px; }
+  font-size: 11px; font-weight: 600; color: #4a5470; padding-top: 3px; }
 .st {
   display: inline-block; padding: 2px 5px 1px; border-radius: 3px; margin-left: 5px;
   font: 700 9.5px/1.1 Bahnschrift, sans-serif; letter-spacing: .03em; color: #fff; flex: none;
@@ -91,14 +91,14 @@ h4 { font: 700 15px/1.1 "Segoe UI", Roboto, sans-serif; margin-top: 1px; }
 .nums { background: #14213d; color: #fff; padding: 8px 10px; display: flex; flex-direction: column; justify-content: space-between; }
 .nums h2 { font: 700 13px/1 Bahnschrift, sans-serif; color: #ffd23f; letter-spacing: .05em; }
 .nums div { border-top: 1px solid #34466f; padding-top: 3px; }
-.nums b { display: block; font: 700 27px/1 Cambria, Georgia, serif; font-variant-numeric: lining-nums; color: #fff; }
+.nums b { display: block; font: 700 33px/1 Cambria, Georgia, serif; font-variant-numeric: lining-nums; color: #fff; }
 .nums div:nth-of-type(odd) b { color: #ffd23f; }
-.nums span { font-size: 11px; color: #cfd6e6; }
+.nums span { font-size: 12.5px; font-weight: 600; color: #dfe5f0; }
 
-.row3 h2 { font: 700 12.5px/1 Bahnschrift, sans-serif; letter-spacing: .04em; color: #b42318; margin-bottom: 4px; }
+.row3 h2 { font: 700 13.5px/1 Bahnschrift, sans-serif; letter-spacing: .04em; color: #b42318; margin-bottom: 4px; }
 .also { background: #fffdf8; border: 1px solid #ddd3bf; padding: 6px 8px; }
 .also ol { list-style: none; columns: 3; column-gap: 12px; }
-.also li { font-size: 12px; line-height: 1; height: 14.2px; margin-bottom: 1.3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 3px; }
+.also li { font-size: 14px; line-height: 1; height: 19px; margin-bottom: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 3px; }
 .also li b { font-weight: 700; flex: none; }
 .also li .st { font-size: 8.5px; margin-left: 3px; padding: 1px 3px; }
 .map { background: #fffdf8; border: 1px solid #ddd3bf; padding: 6px 8px 4px; }

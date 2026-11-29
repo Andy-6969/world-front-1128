@@ -44,7 +44,7 @@ def feature(n, s):
             f'<b class="badge">{escape(s.badge)}</b></div>'
             f'<div class="txt"><p class="kick" style="color:{REGIONS[s.region][1]}">{s.field}</p>'
             f'<h4>{escape(s.headline)}</h4><p class="dek">{escape(s.dek)}</p>'
-            f'<p class="src">{escape(s.credit)}{status(s)}</p></div></article>')
+            f'<p class="src">{escape(s.credit.split(" · ")[0])}{status(s)}</p></div></article>')
 
 
 def brief(n, s):
