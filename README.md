@@ -6,11 +6,11 @@
 
 Our entry for the [make.fun](https://make.fun/bounty/news-image-20261128) bounty "Sum up 28 November's world news in one image".
 
-A single drawn broadsheet of Saturday 28 November 2026: three lead stories (Taiwan's local elections,
-the school blast in Afghanistan's Kunar province, Russia's claim of 1,246 drones downed), ten pictured
-cards, 33 one-line briefs each with its outlet, the day in numbers, a UTC clock strip, a locator map
-keyed by story number, a "how sure" tag on each story, and a closing note that restates the key facts
-and names the other days' news that was left out. 46 stories across 11 regions in all. Every line is
+Saturday 28 November 2026 on one world map. The lead story (Taiwan's local elections) runs as a banner;
+twelve big-type callouts sit above and below the map, each tied by a line to its numbered pin, from the
+Los Angeles quake to the Kunar school blast, Russia's claim of 1,246 drones downed and Victoria's change
+of government. Twelve more one-liners and a date check naming the other days' news that was left out
+finish the page: 25 stories across 11 regions, every line big enough to read at 300 px. Each story is
 traced to its reporting in [docs/sources.md](docs/sources.md).
 
 ![The 28 November 2026 page](entry.png)
@@ -26,13 +26,14 @@ All art is SVG written by hand in Python: no photographs, no image models.
 
 - `front/edition.py` – the day's stories, their places, sources and how sure each one is
 - `front/art.py` – the drawn scenes, built from a handful of SVG primitives
-- `front/page.py` – composes the HTML page and writes the source ledger
+- `front/world.py` + `front/world.css` – the map-centred page this entry shows
+- `front/page.py` – the earlier broadsheet layout (46 stories); also writes the source ledger
 - `front/atlas.py` – the locator map (Natural Earth 1:110m land, public domain)
 - `front/style.css` – type sizes chosen to stay readable at 300–480 px
 - `front/draw.ps1` + `front/export.py` – headless Chrome screenshot at 2x, scaled to 1024 px
 
 To redraw on Windows: install Python with Pillow and Google Chrome, put
 [`ne_110m_land.geojson`](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson)
-in a folder, set `NE_DIR` to it and run `./front/draw.ps1`.
+in a folder, set `NE_DIR` to it and run `./front/draw.ps1 -Layout world.py`.
 
 [MIT License](LICENSE)
